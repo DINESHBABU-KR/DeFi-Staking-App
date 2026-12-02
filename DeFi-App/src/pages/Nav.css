@@ -1,0 +1,111 @@
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-brand {
+  color: var(--text-h);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-brand span {
+  color: var(--accent);
+  margin-left: 4px;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.wallet-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wallet-actions button {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-h);
+  cursor: pointer;
+  font: inherit;
+  padding: 8px 12px;
+}
+
+.wallet-actions button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.wallet-address {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.wallet-error {
+  flex-basis: 100%;
+  margin: 0;
+  color: #b42318;
+  font-size: 13px;
+  text-align: right;
+}
+
+.site-nav-link {
+  border-radius: 6px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 10px 14px;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.site-nav-link:hover,
+.site-nav-link:focus-visible {
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.site-nav-link:focus-visible,
+.site-brand:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 20px;
+  }
+
+  .site-nav {
+    justify-content: flex-start;
+    gap: 2px;
+    width: 100%;
+  }
+
+  .wallet-actions {
+    flex-wrap: wrap;
+  }
+
+  .site-nav-link {
+    padding: 9px 10px;
+  }
+}

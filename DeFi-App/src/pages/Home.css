@@ -1,0 +1,102 @@
+.home-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+}
+
+.wallet-panel,
+.metric-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.wallet-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+
+.staking-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.contract-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.contract-action {
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: flex;
+  flex: 1 1 220px;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  scroll-margin-top: 20px;
+}
+
+.contract-action h2,
+.contract-action p {
+  margin: 0;
+}
+
+.contract-action form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contract-action label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contract-action input,
+.contract-action button {
+  font: inherit;
+  padding: 8px;
+}
+
+.contract-action button {
+  cursor: pointer;
+}
+
+.contract-action button:disabled {
+  cursor: wait;
+}
+
+.metric-card {
+  box-sizing: border-box;
+  flex: 1 1 200px;
+}
+
+.metric-card h2 {
+  margin: 0 0 12px;
+}
+
+.metric-card p {
+  margin: 0 0 8px;
+}
+
+@media (max-width: 600px) {
+  .home-dashboard {
+    padding: 20px;
+  }
+
+  .metric-card {
+    flex-basis: 100%;
+  }
+
+  .contract-action {
+    flex-basis: 100%;
+  }
+}
